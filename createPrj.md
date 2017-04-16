@@ -1,14 +1,15 @@
-1.download nodes && install
-2. npm install cordova -g
-3.npm install ionic -g
-4. cd usr/develop/ionic
-5. ionic start myApp
-6. ionic platform add iOS
-7. modify name in myApp/config.xml
-8. ionic build ios.
+1.download nodes && install.  
+2. npm install cordova -g. 
+3.npm install ionic -g. 
+4. cd usr/develop/ionic. 
+5. ionic start myApp. 
+6. ionic platform add iOS. 
+7. modify name in myApp/config.xml. 
+8. ionic build ios.  
 
-cordova wkwebview
-1.cordova plugin add cordovan-plugin-wkwevview-engine
-2. cordova plugin https://github.com/apache/cordova-plugins#local-webserver
-3.do config reference to local-webserver's readme file.
+cordova wkwebview. 
+1.cordova plugin add cordovan-plugin-wkwevview-engine. 
+2. cordova plugin https://github.com/apache/cordova-plugins#local-webserver. 
+3.do config reference to local-webserver's readme file.  
+
 
