@@ -10,6 +10,8 @@
 cordova wkwebview issues:  
 1.cordova plugin add cordova-plugin-wkwevview-engine.  
 2. cordova plugin https://github.com/apache/cordova-plugins#local-webserver.   
-3.do config reference to local-webserver's readme file.  
+3.do config reference to local-webserver's readme file. 
 
+cordova wkwebview 
+cordova plugin add https://github.com/apache/cordova-plugins.git#wkwebview-engine-localhost 
 
