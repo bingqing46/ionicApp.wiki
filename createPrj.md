@@ -7,7 +7,12 @@
 7. modify name in myApp/config.xml.  
 8. ionic build ios.  
 
-cordova wkwebview issues:  
+
+plugins:
+cordova plugin add cordova-plugin-wkwebview-engine
+cordova plugin add https://github.com/apache/cordova-plugins#local-webserver
+cordova plugin add WifiWizard
+
 1.cordova plugin add cordova-plugin-wkwevview-engine.  
 2. cordova plugin https://github.com/apache/cordova-plugins#local-webserver.   
 3.do config reference to local-webserver's readme file. 
