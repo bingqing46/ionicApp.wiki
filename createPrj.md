@@ -3,7 +3,7 @@
 3.npm install ionic -g.  
 4. cd usr/develop/ionic.  
 5. ionic start myApp.  
-6. ionic platform add iOS.  
+6. ionic platform add iOS(ionic cordova platform add browser).  
 7. modify name in myApp/config.xml.  
 8. ionic build ios.  
 
@@ -14,4 +14,3 @@ cordova wkwebview issues:
 
 cordova wkwebview 
 cordova plugin add https://github.com/apache/cordova-plugins.git#wkwebview-engine-localhost 
-
