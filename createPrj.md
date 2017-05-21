@@ -25,8 +25,8 @@ pod setup.
 cordova plugin add phonegap-plugin-push. 
 
 
-
-
+  
+npm config get registry
 
 
 
