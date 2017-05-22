@@ -9,9 +9,9 @@
 
 
 plugins:
-cordova plugin add cordova-plugin-wkwebview-engine. 
+cordova plugin add cordova-plugin-wkwebview-engine.  
 cordova plugin add https://github.com/apache/cordova-plugins#local-webserver.  
-cordova plugin add WifiWizard. 
+cordova plugin add wifiwizard.  
 cordova plugin add cordova-background-geolocation-lt
 cordova plugin add cordova-plugin-backbutton. 
 cordova plugin add cordova-plugin-camera. 
