@@ -11,7 +11,7 @@ vue init webpack pcwork
 ? Use ESLint to lint your code? Yes
 ? Pick an ESLint preset Standard
 ? Setup unit tests with Karma + Mocha? Yes
-? Setup e2e tests with Nightwatch? No
+? Setup e2e tests with Nightwatch? No  
 3.cd pcwork  
 4.npm install
 5.把svn下的src代码下载到src目录下（清空原来的src）,以及static目录
