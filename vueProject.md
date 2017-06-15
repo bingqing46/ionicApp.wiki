@@ -14,5 +14,5 @@ vue init webpack pcwork
 ? Setup e2e tests with Nightwatch? No    
 3.cd pcwork  
 4.npm install  
-5.把svn下的src代码下载到src目录下（清空原来的src）,以及static目录  
+5.把svn下的src代码下载到src目录下（清空原来的src）,以及static目录,   以及index.html
 6.npm install --save vue-resource vuex-router-sync vee-validate iview vuex vue-file-upload
