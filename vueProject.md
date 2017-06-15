@@ -15,4 +15,6 @@ vue init webpack pcwork
 3.cd pcwork  
 4.npm install  
 5.把svn下的src代码下载到src目录下（清空原来的src）,以及static目录,   以及index.html
-6.npm install --save vue-resource vuex-router-sync vee-validate iview vuex vue-file-upload
+6.npm install --save vue-resource vuex-router-sync vee-validate iview vuex vue-file-upload. 
+7.npm run dev.（开发起服务） 
+8.npm run build.（编译部署环境代码）
