@@ -24,6 +24,15 @@
 `import { wsInterface } from  ‘cmdModule.js’`
 * global的方式如下：
   页面引入cmdModule.js, 并引入它依赖文件netbeat-js-sdk-2.0.js
+### 使用说明
+> 一般情况下控制的调用顺序是
+`let cmd = wsInterface.buildControlCMD(device, key, value);
+wsInterface.sendCMD(cmd);
+`
+> 查询的调用顺序是
+`let cmd = buildQueryStatusCMD(groupStr, wiserIndexCodeStr, addrs);
+wsInterface.sendCMD(cmd);
+`
 ### 接口说明
 
 | 接口        | 描述    |
@@ -55,14 +64,16 @@
 | cmd        | 生成发送二进制数据的原始对象，就是通过buildControlCMD和buildQueryStatusCMD生成文件|
 
 #### buildControlCMD
-生成用于生成二进制文件的原始数据，不能复用，可以参考
+生成用于生成二进制文件的原始数据，不能复用，可以参考  
+
 | 参数        | 描述    |
 | --------   | :-----  |
 | device        | 对象，符合下表数据格式     |
 | key        | 无用数据，忽略 |
 | value      | 发送的值    |
 
-device符合的数据格式
+device符合的数据格式  
+
 | 参数        | 描述    |
 | --------   | :-----  |
 | homeId | 对象，符合下表数据格式     |
@@ -85,3 +96,14 @@ device符合的数据格式
 | groupIdStr        | groupIdStr，家的信息里     |
 | wiserIndexCodeStr        | deepwiser的wiserIndexCodeStr  |
 | addrs      | 地址数组    |
+
+#### parseReceiveMessage
+deepwiser的response返回解析以后的数据
+| 参数        | 描述    |
+| --------   | :-----  |
+| afn        | 参考附件Deepwiser通信协议规范     |
+| wiserIndexCodeStr        | deepwiser的wiserIndexCodeStr  |
+| data      | 解析后的数据信息，包含value，addr，deviceType，可以根据它们更新数据    |
+
+####  特殊说明
+dataType为2的时候，无论发送数据还是解析数据都将value转化为value／100
