@@ -23,7 +23,8 @@
 * es6的方式引入如下：
 `import { wsInterface } from  ‘cmdModule.js’`
 * global的方式如下：
-  页面引入cmdModule.js, 并引入它依赖文件netbeat-js-sdk-2.0.js
+  页面引入cmdModule.js, 并引入它依赖文件netbeat-js-sdk-2.0.js，
+  还需要把wsInterface修改为一个普通的对象，现在是以类的方式编写
 ### 使用说明
 > 一般情况下控制的调用顺序是
 ```
