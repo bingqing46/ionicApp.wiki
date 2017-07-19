@@ -10,12 +10,7 @@
 * global的方式如下：
   去掉netbeat-js-sdk-2.0.js的第7行的export，直接拿全局方法netbeat可以使用
 ### 接口说明
-| 接口        | 描述    |
-| --------   | :-----  |
-| login        | ws登录deepwiser服务器      |
-| sendCMD        | 给deepwiser服务器发送命令      |
-| buildControlCMD        | 生成控制命令的数据      | 
-| buildQueryStatusCMD        | 生成查询命令的数据      | 
+可以不关注，在cmdModule做了二次封装
 
 ## cmdModule.js
 > 基于netbeat-js-sdk-2.0.js封装的，可复用的方法为NetbeatService，不可复用的是wsInterface，需要修改wsInterface接口所有方法的具体实现跟业务代码一致
