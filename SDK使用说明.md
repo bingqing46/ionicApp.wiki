@@ -41,8 +41,9 @@
 | auth        | 用户auth，登录后返回的auth      |
 
 > 在528行左右，这里有一个netbeatService.login,有三个参数需要业务重写，分别是
-  `netbeatService.login(wsUrl, id ,auth, callback, receiveData, offline)`
- | 参数        | 描述    |
+  `netbeatService.login(wsUrl, id ,auth, callback, receiveData, offline)`  
+
+| 参数        | 描述    |
 | --------   | :-----  |
 | callback        | 登录deepwiser成功后的回调      |
 | receiveData        | 接受来着deepwiser的数据上报回调，即上面的parseReceiveMessage      |
@@ -57,9 +58,30 @@
 生成用于生成二进制文件的原始数据，不能复用，可以参考
  | 参数        | 描述    |
 | --------   | :-----  |
-| device        | 登录deepwiser成功后的回调      |
-| key        | 接受来着deepwiser的数据上报回调，即上面的parseReceiveMessage 
-| deepwiser离线的回调      |
+| device        | 对象，符合下表数据格式     |
+| key        | 无用数据，忽略 |
+| value      | 发送的值    |
+
+device符合的数据格式
+ | 参数        | 描述    |
+| --------   | :-----  |
+| homeId | 对象，符合下表数据格式     |
+| chatId        | groupIdStr，家的信息里 |
+| wiserId      | deepwiser的id    |
+| wiserIndexCodeStr      | deepwiser的wiserIndexCodeStr    |
+| eCode      | 设备类型，见附件参考.png    |
+| type      | 地址类型，区分是反馈地址还是控制地址，1---show,2---control   |
+| addrType      | 地址类型,见附件参考.png的参考类型   |
+| addr      | 地址   |
+| valueType      | 0-1bit 1-1byte 2-2byte 4-4byte   |
+| value      | 值   |
+| knxInfo      |knx的一些信息   |
+| name      | 设备名称   |
 
 
 #### buildQueryStatusCMD
+| 参数        | 描述    |
+| --------   | :-----  |
+| groupIdStr        | groupIdStr，家的信息里     |
+| wiserIndexCodeStr        | deepwiser的wiserIndexCodeStr  |
+| addrs      | 地址数组    |
