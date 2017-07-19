@@ -26,13 +26,15 @@
   页面引入cmdModule.js, 并引入它依赖文件netbeat-js-sdk-2.0.js
 ### 使用说明
 > 一般情况下控制的调用顺序是
-`let cmd = wsInterface.buildControlCMD(device, key, value);
+```
+let cmd = wsInterface.buildControlCMD(device, key, value);
 wsInterface.sendCMD(cmd);
-`
+```
 > 查询的调用顺序是
-`let cmd = buildQueryStatusCMD(groupStr, wiserIndexCodeStr, addrs);
+```
+let cmd = buildQueryStatusCMD(groupStr, wiserIndexCodeStr, addrs);
 wsInterface.sendCMD(cmd);
-`
+```
 ### 接口说明
 
 | 接口        | 描述    |
@@ -72,7 +74,7 @@ wsInterface.sendCMD(cmd);
 | key        | 无用数据，忽略 |
 | value      | 发送的值    |
 
-device符合的数据格式  
+device符合的数据格式    
 
 | 参数        | 描述    |
 | --------   | :-----  |
@@ -98,7 +100,8 @@ device符合的数据格式
 | addrs      | 地址数组    |
 
 #### parseReceiveMessage
-deepwiser的response返回解析以后的数据
+deepwiser的response返回解析以后的数据  
+
 | 参数        | 描述    |
 | --------   | :-----  |
 | afn        | 参考附件Deepwiser通信协议规范     |
