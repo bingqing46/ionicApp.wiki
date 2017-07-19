@@ -19,6 +19,10 @@
 * global的方式如下：
   页面引入cmdModule.js, 并引入它依赖文件netbeat-js-sdk-2.0.js
 ### 接口说明
-         login(id, auth)
-            Id —  用户id
-            Auth — 用户auth，登录时后台返回的数据
+
+| 接口        | 描述    |
+| --------   | -----:  |
+| login        | ws登录deepwiser服务器      |
+| sendCMD        | 给deepwiser服务器发送命令      |
+| buildControlCMD        | 生成控制命令的数据      | 
+| buildQueryStatusCMD        | 生成查询命令的数据      | 
