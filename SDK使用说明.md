@@ -72,18 +72,18 @@ wsInterface.sendCMD(cmd);
 
 device符合的数据格式    
 
-| 参数        | 描述    |
-| --------   | :-----  |
-| homeId | 对象，符合下表数据格式     |
-| chatId        | groupIdStr，家的信息里 |
-| wiserId      | deepwiser的id    |
-| wiserIndexCodeStr      | deepwiser的wiserIndexCodeStr    |
-| eCode      | 设备类型，见附件参考.png    |
-| type      | 地址类型，区分是反馈地址还是控制地址，1---show,2---control   |
-| addrType      | 地址类型,见附件参考.png的参考类型   |
-| addr      | 地址   |
-| valueType      | 0-1bit 1-1byte 2-2byte 4-4byte   |
-| value      | 值   |
+| 参数        | 描述    | 是否必须  |
+| --------   | :-----  | :------- |
+| homeId | 对象，符合下表数据格式     | Y |
+| chatId        | groupIdStr，家的信息里 | Y |
+| wiserId      | deepwiser的id    | N |
+| wiserIndexCodeStr      | deepwiser的wiserIndexCodeStr    | Y |
+| eCode      | 设备类型，见附件参考.png    | Y |
+| type      | 地址类型，区分是反馈地址还是控制地址，1---show,2---control   | Y |
+| addrType      | 地址类型,见附件参考.png的参考类型   | Y |
+| addr      | 地址   | Y |
+| valueType      | 0-1bit 1-1byte 2-2byte 4-4byte   | N |
+| value      | 值   | N |
 | knxInfo      |knx的一些信息   |
 | name      | 设备名称   |
 
@@ -100,9 +100,29 @@ deepwiser的response返回解析以后的数据
 
 | 参数        | 描述    |
 | --------   | :-----  |
-| afn        | 参考附件Deepwiser通信协议规范     |
+| afn        | 参考附件Deepwiser通信协议规范,空调的afn统一为3，对应代码里是cmdModule的462行的分支     |
 | wiserIndexCodeStr        | deepwiser的wiserIndexCodeStr  |
 | data      | 解析后的数据信息，包含value，addr，deviceType，可以根据它们更新数据    |
 
-####  特殊说明
-dataType为2的时候，无论发送数据还是解析数据都将value转化为value／100
+####  附加说明
+addrType说明
+| 值        | 描述    |
+| --------   | :-----  |
+| 0        | 开关     |
+| 1        | 模式     |
+| 2        | 风速     |
+| 3        | 空调温度     |
+| 4        | 室温     |
+
+deviceType说明
+| 值        | 描述    |
+| --------   | :-----  |
+| 3        | 空调     |
+
+value映射说明
+| 描述        | 映射关系    |
+| --------   | :-----  |
+| 开关        | 0-关，1-开     |
+| 模式        | 0-自动，1-制冷，2-制热，3-干燥，4-通风|
+| 风速        | 1-小，3-中，5-大|
+
