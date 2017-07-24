@@ -82,10 +82,10 @@ device符合的数据格式
 | type      | 地址类型，区分是反馈地址还是控制地址，1---show,2---control   | Y |
 | addrType      | 地址类型,见附件参考.png的参考类型   | Y |
 | addr      | 地址   | Y |
-| valueType      | 0-1bit 1-1byte 2-2byte 4-4byte   | N |
-| value      | 值   | N |
-| knxInfo      |knx的一些信息   |
-| name      | 设备名称   |
+| valueType      | 0-1bit 1-1byte 2-2byte 4-4byte   | Y |
+| value      | 值   | Y |
+| knxInfo      |knx的一些信息   | N |
+| name      | 设备名称   | N |
 
 
 #### buildQueryStatusCMD
@@ -98,14 +98,15 @@ device符合的数据格式
 #### parseReceiveMessage
 deepwiser的response返回解析以后的数据  
 
-| 参数        | 描述    |
+| 参数       | 描述    |
 | --------   | :-----  |
 | afn        | 参考附件Deepwiser通信协议规范,空调的afn统一为3，对应代码里是cmdModule的462行的分支     |
 | wiserIndexCodeStr        | deepwiser的wiserIndexCodeStr  |
 | data      | 解析后的数据信息，包含value，addr，deviceType，可以根据它们更新数据    |
 
 ####  附加说明
-addrType说明
+addrType说明  
+
 | 值        | 描述    |
 | --------   | :-----  |
 | 0        | 开关     |
@@ -114,12 +115,14 @@ addrType说明
 | 3        | 空调温度     |
 | 4        | 室温     |
 
-deviceType说明
+deviceType说明  
+
 | 值        | 描述    |
 | --------   | :-----  |
 | 3        | 空调     |
 
-value映射说明
+value映射说明  
+
 | 描述        | 映射关系    |
 | --------   | :-----  |
 | 开关        | 0-关，1-开     |
