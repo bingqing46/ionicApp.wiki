@@ -35,6 +35,7 @@ function wsInterface() {
 }
 
 wsInterface.prototype = {
+  constructor: wsInterface,
   login: function(){},
   sendCMD: function(){},
   buildControlCMD: function(){}
