@@ -19,7 +19,26 @@
 `import { wsInterface } from  ‘cmdModule.js’`
 * global的方式如下：
   页面引入cmdModule.js, 并引入它依赖文件netbeat-js-sdk-2.0.js，
-  还需要把wsInterface修改为一个普通的对象，现在是以类的方式编写
+  需要去掉头部的import依赖，neatbeat除外。
+  接口wsInterface是一个纯业务的封装，你们可以把它单独拿出来，只复用cmdModule里面的NetbeatService对象。
+  复用wsInterface，需要把wsInterface修改为一个普通的对象，现在是以类的方式编写,修改的思路如下：
+`
+// es6
+export wsInterface {
+   login() {}
+   sendCMD() {}
+   buildControlCMD() {}
+}
+// es5
+function wsInterface() {
+}
+
+wsInterface.prototype = {
+  login: function(){},
+  sendCMD: function(){},
+  buildControlCMD: function(){}
+}
+`
 ### 使用说明
 > 一般情况下控制的调用顺序是
 ```
