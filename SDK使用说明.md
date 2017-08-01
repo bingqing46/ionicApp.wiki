@@ -116,7 +116,7 @@ device符合的数据格式
 | wiserIndexCodeStr        | deepwiser的wiserIndexCodeStr  |
 | addrs      | 地址数组    |
 
-addrs是一个对象，addrs的描述信息如下  
+addrs是一个对象数组，addrs的描述信息如下  
 
 | 参数        | 描述    |
 | --------   | :-----  |
