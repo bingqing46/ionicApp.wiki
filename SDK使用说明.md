@@ -116,6 +116,14 @@ device符合的数据格式
 | wiserIndexCodeStr        | deepwiser的wiserIndexCodeStr  |
 | addrs      | 地址数组    |
 
+addrs是一个对象，addrs的描述信息如下
+| 参数        | 描述    |
+| --------   | :-----  |
+| eCode        | 设备类型     |
+| addr        | 地址  |
+
+使用实例：wsInterface.buildQueryStatusCMD('xxxx','xx', [{eCode:3,addr:701},{eCode:3,addr:702}])
+
 #### parseReceiveMessage
 deepwiser的response返回解析以后的数据  
 
@@ -149,4 +157,3 @@ value映射说明
 | 开关        | 0-关，1-开     |
 | 模式        | 0-自动，1-制冷，2-制热，3-干燥，4-通风|
 | 风速        | 1-小，3-中，5-大|
-
