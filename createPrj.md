@@ -36,3 +36,5 @@ npm config get registry
 
 cordova wkwebview 
 cordova plugin add https://github.com/apache/cordova-plugins.git#wkwebview-engine-localhost 
+
+https://issues.apache.org/jira/browse/CB-12863
