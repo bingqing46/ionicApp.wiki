@@ -42,3 +42,5 @@ cordova wkwebview
 cordova plugin add https://github.com/apache/cordova-plugins.git#wkwebview-engine-localhost 
 
 https://issues.apache.org/jira/browse/CB-12863
+
+2017/12/31  add libcocoaLumberjack.a, 不需要framework，否则会报错
