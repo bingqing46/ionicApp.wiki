@@ -21,6 +21,7 @@ cordova plugin add cordova-plugin-http.
 cordova plugin add cordova-plugin-image-picker.   
 cordova plugin add cordova-plugin-network-information.  
 cordova plugin add ionic-plugin-keyboard.   
+安装phonegap-plugin-push  
 pod setup.  
 cordova plugin add phonegap-plugin-push. 
 
