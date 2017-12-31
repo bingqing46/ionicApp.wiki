@@ -24,7 +24,8 @@ cordova plugin add cordova-plugin-image-picker.
 cordova plugin add cordova-plugin-network-information.  
 cordova plugin add ionic-plugin-keyboard.   
 安装phonegap-plugin-push  
-pod setup.  
+pod setup.   
+schame 选择libpods-Deepwiser，构建
 cordova plugin add phonegap-plugin-push. 
 
 
